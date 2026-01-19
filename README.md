@@ -11,8 +11,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/caleb-petterson-494098290/" target="blank"><img align="center" src="https://raw.githubusercontent.com/cpet2301/cpet2301/linked-in-alt.svg" alt="caleb-petterson-494098290" height="30" width="40" /></a>
-<a href="https://medium.com/@calebpetterson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/cpet2301/cpet2301/medium.svg" alt="@calebpetterson" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/caleb-petterson-494098290/" target="blank"><img align="center" src="https://raw.githubusercontent.com/cpet2301/cpet2301/main/linkedin.svg" alt="caleb-petterson-494098290" height="30" width="40" /></a>
+<a href="https://medium.com/@calebpetterson" target="blank"><img align="center" src="https://raw.githubusercontent.com/cpet2301/cpet2301/main/medium.svg" alt="@calebpetterson" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
